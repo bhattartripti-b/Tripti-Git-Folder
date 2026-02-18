@@ -1,0 +1,265 @@
+{
+  "info": {
+    "_postman_id": "ca47efb5-170e-4d57-9c25-f6f39553559b",
+    "name": "HR One",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48104922"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?gsessionid=JUvLfsNNAGR28MgxjsSSIfeY0lqwNEfk-O9GmPlpD40&VER=8&database=projects%2Fhrone-chats-production%2Fdatabases%2F(default)&RID=rpc&SID=_dySqSwwCRCU0gnKcL8W1w&AID=6&CI=0&TYP",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "origin",
+            "value": "https://app.hrone.cloud"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://app.hrone.cloud/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?1"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Android\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "cross-site"
+          },
+          {
+            "key": "sec-fetch-storage-access",
+            "value": "active"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36"
+          },
+          {
+            "key": "x-browser-channel",
+            "value": "stable"
+          },
+          {
+            "key": "x-browser-copyright",
+            "value": "Copyright 2025 Google LLC. All Rights reserved."
+          },
+          {
+            "key": "x-browser-validation",
+            "value": "UujAs0GAwdnCJ9nvrswZ+O+oco0="
+          },
+          {
+            "key": "x-browser-year",
+            "value": "2025"
+          },
+          {
+            "key": "x-client-data",
+            "value": "CJa2yQEIpLbJAQipncoBCOjsygEIlqHLAQiFoM0BCJGkzwEY76LPAQ=="
+          }
+        ],
+        "url": {
+          "raw": "https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?gsessionid=JUvLfsNNAGR28MgxjsSSIfeY0lqwNEfk-O9GmPlpD40&VER=8&database=projects%2Fhrone-chats-production%2Fdatabases%2F(default)&RID=rpc&SID=_dySqSwwCRCU0gnKcL8W1w&AID=6&CI=0&TYPE=xmlhttp&zx=lbrbtai74et8&t=1",
+          "protocol": "https",
+          "host": [
+            "firestore",
+            "googleapis",
+            "com"
+          ],
+          "path": [
+            "google.firestore.v1.Firestore",
+            "Listen",
+            "channel"
+          ],
+          "query": [
+            {
+              "key": "gsessionid",
+              "value": "JUvLfsNNAGR28MgxjsSSIfeY0lqwNEfk-O9GmPlpD40"
+            },
+            {
+              "key": "VER",
+              "value": "8"
+            },
+            {
+              "key": "database",
+              "value": "projects%2Fhrone-chats-production%2Fdatabases%2F(default)"
+            },
+            {
+              "key": "RID",
+              "value": "rpc"
+            },
+            {
+              "key": "SID",
+              "value": "_dySqSwwCRCU0gnKcL8W1w"
+            },
+            {
+              "key": "AID",
+              "value": "6"
+            },
+            {
+              "key": "CI",
+              "value": "0"
+            },
+            {
+              "key": "TYPE",
+              "value": "xmlhttp"
+            },
+            {
+              "key": "zx",
+              "value": "lbrbtai74et8"
+            },
+            {
+              "key": "t",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?gsessionid=JUvLfsNNAGR28MgxjsSSIfeY0lqwNEfk-O9GmPlpD40&VER=8&database=projects%2Fhrone-chats-production%2Fdatabases%2F(default)&RID=rpc&SID=_dySqSwwCRCU0gnKcL8W1w&AID=6&CI=0&TYPE=xmlhttp&zx=lbrbtai74et8&t=1' \\\r\n  -H 'accept: */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9' \\\r\n  -H 'origin: https://app.hrone.cloud' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://app.hrone.cloud/' \\\r\n  -H 'sec-ch-ua: \"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"' \\\r\n  -H 'sec-ch-ua-mobile: ?1' \\\r\n  -H 'sec-ch-ua-platform: \"Android\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: cross-site' \\\r\n  -H 'sec-fetch-storage-access: active' \\\r\n  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36' \\\r\n  -H 'x-browser-channel: stable' \\\r\n  -H 'x-browser-copyright: Copyright 2025 Google LLC. All Rights reserved.' \\\r\n  -H 'x-browser-validation: UujAs0GAwdnCJ9nvrswZ+O+oco0=' \\\r\n  -H 'x-browser-year: 2025' \\\r\n  -H 'x-client-data: CJa2yQEIpLbJAQipncoBCOjsygEIlqHLAQiFoM0BCJGkzwEY76LPAQ=='"
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "https://app.hrone.cloud/api/Default/LogOnType",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json, text/plain, */*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "accessmode",
+            "value": "W"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          },
+          {
+            "key": "domaincode",
+            "value": "piramal"
+          },
+          {
+            "key": "origin",
+            "value": "https://app.hrone.cloud"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://app.hrone.cloud/login"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?1"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Android\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36"
+          },
+          {
+            "key": "x-requested-with",
+            "value": "https://app.hrone.cloud"
+          },
+          {
+            "key": "Cookie",
+            "value": "_gcl_gs=2.1.k1$i1760375982$u25742052; _gcl_au=1.1.2063940443.1760375988; _fbp=fb.1.1760375988786.50748955801998453; _clck=1giuea7%5E2%5Eg04%5E0%5E1755; sib_cuid=cff3024d-9b24-477f-8c00-3eed0072d1e1; _ga_0Y3QQVMPQ3=GS2.1.s1760375987$o10$g1$t1760375990$j57$l0$h0; _gid=GA1.2.4742258.1767085854; ARRAffinity=ec0e9080786a74ec6dce574de87877c0865ff0dfcd55f9072fc5df82bc364b1f; ARRAffinitySameSite=ec0e9080786a74ec6dce574de87877c0865ff0dfcd55f9072fc5df82bc364b1f; _ga=GA1.1.462672760.1729512861; _ga_JX6GC3NG4T=GS2.2.s1767166925$o34$g0$t1767166925$j60$l0$h1245668402; _ga_Q65Q7BLF7W=GS2.1.s1767166923$o51$g1$t1767167265$j22$l0$h0; _ga_1P96SLMGGR=GS2.1.s1767166920$o35$g1$t1767167265$j22$l0$h2124248636; _ga_8T7RXEPLZZ=GS2.1.s1767166923$o53$g1$t1767167265$j21$l0$h0"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"logOnParam\":\"9717066827\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://app.hrone.cloud/api/Default/LogOnType",
+          "protocol": "https",
+          "host": [
+            "app",
+            "hrone",
+            "cloud"
+          ],
+          "path": [
+            "api",
+            "Default",
+            "LogOnType"
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://app.hrone.cloud/api/Default/LogOnType' \\\r\n  -H 'accept: application/json, text/plain, */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9' \\\r\n  -H 'accessmode: W' \\\r\n  -H 'content-type: application/json' \\\r\n  -b '_gcl_gs=2.1.k1$i1760375982$u25742052; _gcl_au=1.1.2063940443.1760375988; _fbp=fb.1.1760375988786.50748955801998453; _clck=1giuea7%5E2%5Eg04%5E0%5E1755; sib_cuid=cff3024d-9b24-477f-8c00-3eed0072d1e1; _ga_0Y3QQVMPQ3=GS2.1.s1760375987$o10$g1$t1760375990$j57$l0$h0; _gid=GA1.2.4742258.1767085854; ARRAffinity=ec0e9080786a74ec6dce574de87877c0865ff0dfcd55f9072fc5df82bc364b1f; ARRAffinitySameSite=ec0e9080786a74ec6dce574de87877c0865ff0dfcd55f9072fc5df82bc364b1f; _ga=GA1.1.462672760.1729512861; _ga_JX6GC3NG4T=GS2.2.s1767166925$o34$g0$t1767166925$j60$l0$h1245668402; _ga_Q65Q7BLF7W=GS2.1.s1767166923$o51$g1$t1767167265$j22$l0$h0; _ga_1P96SLMGGR=GS2.1.s1767166920$o35$g1$t1767167265$j22$l0$h2124248636; _ga_8T7RXEPLZZ=GS2.1.s1767166923$o53$g1$t1767167265$j21$l0$h0' \\\r\n  -H 'domaincode: piramal' \\\r\n  -H 'origin: https://app.hrone.cloud' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://app.hrone.cloud/login' \\\r\n  -H 'sec-ch-ua: \"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"' \\\r\n  -H 'sec-ch-ua-mobile: ?1' \\\r\n  -H 'sec-ch-ua-platform: \"Android\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-origin' \\\r\n  -H 'user-agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36' \\\r\n  -H 'x-requested-with: https://app.hrone.cloud' \\\r\n  --data-raw '{\"logOnParam\":\"9717066827\"}'"
+      },
+      "response": []
+    }
+  ]
+}
